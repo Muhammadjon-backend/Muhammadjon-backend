@@ -1,4 +1,4 @@
-![Muhammadjon Nosirov. Web, desktop, and Android projects.](assets/portfolio.jpg)
+![Mukhammadjon Nosirov. Web, desktop, and Android projects.](assets/portfolio.jpg)
 
 I build practical apps for the web, Windows, and Android. At hackathons, I turn working prototypes into demos that make the product and its results easy to understand.
 
@@ -17,3 +17,5 @@ Our team built a Windows desktop app and a web version that compare Sentinel-2 i
 | **UzBite** | A team prototype for discovering restaurants and dishes through short videos, browsing menus, and tracking orders. | [Source](https://github.com/IsMaN-programmer/Uzbite) |
 
 **Tools I’ve worked with** · JavaScript, Gemini, C#/.NET, Kotlin, Jetpack Compose
+
+[Connect on LinkedIn](https://www.linkedin.com/in/mukhammadjon-nosirov-82074b2b3/)
