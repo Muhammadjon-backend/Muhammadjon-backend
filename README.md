@@ -1,21 +1,38 @@
 ![Mukhammadjon Nosirov. Web, desktop, and Android projects.](assets/portfolio.jpg)
 
-I build practical apps for the web, Windows, and Android. At hackathons, I turn working prototypes into demos that make the product and its results easy to understand.
+# Mukhammadjon Nosirov
 
-## LandWatch · 2nd place at Uzspace Hackathon
+**Software developer · Windows, Android & Web**
 
-Our team built a Windows desktop app and a web version that compare Sentinel-2 images and flag potential construction changes in New Tashkent. I created the pitch deck and three-minute demo, led the pitch and Q&A, and handled final submission.
+I build apps that help people work with their own data. Two problems I've worked on recently are searching years of exported messages offline and turning a handwritten page into a conversation with an AI model.
 
-[Open LandWatch](https://uzspace.vercel.app/) · [Source and team roles](https://github.com/IsMaN-programmer/Uzspace#team--roles)
+[Download TeleArchive](https://github.com/Muhammadjon-backend/TeleArchive/releases/tag/v1.9) · [Try Handwritten Diary](https://muhammadjon-backend.github.io/handwritten-diary/) · [LinkedIn](https://www.linkedin.com/in/mukhammadjon-nosirov-82074b2b3/)
 
-## Selected projects
+## Projects
 
-| Project | What it does | Explore |
-| --- | --- | --- |
-| **Handwritten Diary** | An installable journal with a stylus-friendly canvas and Gemini responses. | [Live app](https://muhammadjon-backend.github.io/handwritten-diary/) · [Source](https://github.com/Muhammadjon-backend/handwritten-diary) |
-| **TeleArchive** | An offline Windows and Android viewer for Telegram exports with local search, a calendar, and a media library. | [Download](https://github.com/Muhammadjon-backend/TeleArchive/releases/tag/v1.9) · [Project](https://github.com/Muhammadjon-backend/TeleArchive) |
-| **UzBite** | A team prototype for discovering restaurants and dishes through short videos, browsing menus, and tracking orders. | [Source](https://github.com/IsMaN-programmer/Uzbite) |
+### [TeleArchive](https://github.com/Muhammadjon-backend/TeleArchive) · Offline search for Telegram exports
 
-**Tools I’ve worked with** · JavaScript, Gemini, C#/.NET, Kotlin, Jetpack Compose
+I built Windows and Android apps that let you search an exported conversation, jump to a date, and open the original attachments. The index stays on your device, so you can browse your archive offline without signing in to Telegram.
 
-[Connect on LinkedIn](https://www.linkedin.com/in/mukhammadjon-nosirov-82074b2b3/)
+- **Windows · C# and .NET** — The importer reads messages as a stream so it can process an export without loading the entire JSON file into memory.
+- **Android · Kotlin and Jetpack Compose** — SQLite indexes message text and sender names for full-text search. Media3 handles playback.
+
+[Windows ZIP, Android APK and source code](https://github.com/Muhammadjon-backend/TeleArchive/releases/tag/v1.9)
+
+### [Handwritten Diary](https://github.com/Muhammadjon-backend/handwritten-diary) · A journal you can write in by hand
+
+I built an installable web app that lets you write with a stylus, finger, or mouse. JavaScript translates pen pressure into line width on an HTML canvas. When you send a page, the app passes a PNG to Gemini and animates the reply in the journal.
+
+[Try the canvas](https://muhammadjon-backend.github.io/handwritten-diary/) · [See the input and Gemini code](https://github.com/Muhammadjon-backend/handwritten-diary/blob/main/app.js)
+
+## Team projects
+
+**[LandWatch](https://uzspace.vercel.app/) · 2nd place at the Uzspace Hackathon**
+
+Our team compared Sentinel-2 imagery to flag potential construction changes in New Tashkent. I wrote the demo script, produced the three-minute video and slides, led the pitch and Q&A, and handled the final submission. [Method and team roles](https://github.com/IsMaN-programmer/Uzspace#team--roles)
+
+**[UzBite](https://github.com/IsMaN-programmer/Uzbite)** · A team prototype for discovering dishes through short videos, browsing restaurant menus, and tracking orders.
+
+## More code
+
+[Python and Django blog](https://github.com/Muhammadjon-backend/Blog) · [Object-oriented Python exercises](https://github.com/Muhammadjon-backend/OOP-Parsing)
