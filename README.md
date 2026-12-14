@@ -35,4 +35,4 @@ Our team compared Sentinel-2 imagery to flag potential construction changes in N
 
 ## More code
 
-[Python and Django blog](https://github.com/Muhammadjon-backend/Blog) · [Object-oriented Python exercises](https://github.com/Muhammadjon-backend/OOP-Parsing)
+[Python and Django blog](https://github.com/Muhammadjon-backend/Blog) · [Python product page parser](https://github.com/Muhammadjon-backend/OOP-Parsing)
