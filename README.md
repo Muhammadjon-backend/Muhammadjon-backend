@@ -4,7 +4,7 @@
 
 **Software developer · C#/.NET · Kotlin · JavaScript**
 
-I study Computer Engineering at Turin Polytechnic University in Tashkent and build apps for Windows, Android and the web. I led the pitch for [LandWatch](https://uzspace.vercel.app/), which took **2nd place at the 2026 Uzspace Hackathon**.
+I study Computer Engineering at Turin Polytechnic University in Tashkent and build apps for Windows, Android and the web. I led the pitch for [LandWatch](https://uzspace.vercel.app/#/online), which took **2nd place at the 2026 Uzspace Hackathon**.
 
 [LinkedIn](https://www.linkedin.com/in/mukhammadjon-nosirov-82074b2b3/) · [TeleArchive downloads](https://github.com/Muhammadjon-backend/TeleArchive/releases/tag/v1.9) · [Try Handwritten Diary](https://muhammadjon-backend.github.io/handwritten-diary/)
 
@@ -29,7 +29,7 @@ I built an installable notebook that responds to pen pressure and works offline 
 
 Our five-person team compared Sentinel-2 images to flag possible construction changes in New Tashkent. I wrote the demo script, produced the slides and three-minute video, and handled questions from the judges.
 
-[Explore the map](https://uzspace.vercel.app/) · [View validation results](https://github.com/Muhammadjon-backend/LandWatch/blob/main/outputs/summary_metrics.csv) · [Team roles](https://github.com/IsMaN-programmer/Uzspace#team--roles)
+[Open the satellite map](https://uzspace.vercel.app/#/online) · [View validation results](https://github.com/Muhammadjon-backend/LandWatch/blob/main/outputs/summary_metrics.csv) · [Team roles](https://github.com/IsMaN-programmer/Uzspace#team--roles)
 
 ### [UzBite](https://github.com/IsMaN-programmer/Cyberpunks_UzBite) · Captain, Team Cyberpunks
 
